@@ -1,0 +1,6 @@
+asyncio
+loguru
+pydantic>=2.0.0
+opensearch-py[async]
+aiohttp
+geoip2
